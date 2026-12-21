@@ -1,0 +1,33 @@
+{
+ "n": 3683,
+ "name": "Hiking & Backpacking Elevation & Effort Estimator",
+ "function": "estimates effort for backpacking days with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#d97706",
+ "layout": "grid",
+ "port": 36830,
+ "defaults": [
+  22.0,
+  950.0,
+  760,
+  8.0
+ ],
+ "result": [
+  6.41,
+  43.18,
+  36.3,
+  2365.1
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 14 H58 V62 L96 78 V100 H34Z\" fill=\"#d97706\"/><path d=\"M28 100 H102\" stroke=\"#d97706\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
