@@ -1,0 +1,10 @@
+name: ara3683
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hiking & Backpacking Elevation & Effort Estimator — estimates effort for backpacking days with a Naismith-style model: time, climb per km, effort score and energy (ARA 3683, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3683:
+    main: src/main.cr
